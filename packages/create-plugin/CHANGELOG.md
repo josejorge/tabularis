@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.2](https://github.com/josejorge/tabularis/compare/create-plugin-v0.5.1...create-plugin-v0.5.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **notebooks:** preserve scalar syntax in fenced code blocks on HTML export ([#1558](https://github.com/josejorge/tabularis/issues/1558)) ([e2e8890](https://github.com/josejorge/tabularis/commit/e2e88908327355a1dee694486c6a997bdb55a481))
+* **themes:** point theme schema $id at its current location ([#1955](https://github.com/josejorge/tabularis/issues/1955)) ([c298b2e](https://github.com/josejorge/tabularis/commit/c298b2e71ba00648aa682864ec05dcb7c24609ff))
+* **themes:** precompile validators for the desktop CSP ([#1627](https://github.com/josejorge/tabularis/issues/1627)) ([393000f](https://github.com/josejorge/tabularis/commit/393000fba8f04e281e16b1856eefcc1fd48515a3))
+
 ## [0.5.1](https://github.com/TabularisDB/tabularis/compare/create-plugin-v0.5.0...create-plugin-v0.5.1) (2026-12-18)
 
 
